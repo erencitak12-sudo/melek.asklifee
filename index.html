@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Sonsuza Kadar Melek Eren</title>
+    <style>
+        /* 1. Sayfa Arka Planı ve Temel Ayarlar */
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0a0a0a; /* Koyu şık bir arka plan */
+            color: white;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            overflow: hidden;
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('melek_foto.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* 2. Kayan Yazı (Marquee Efekti) */
+        .marquee-container {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 0, 102, 0.3);
+            padding: 10px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            box-shadow: 0 0 15px #ff0066;
+        }
+
+        .marquee-text {
+            display: inline-block;
+            padding-left: 100%;
+            animation: marquee 15s linear infinite;
+            font-size: 20px;
+            font-weight: bold;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        @keyframes marquee {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(-100%, 0); }
+        }
+
+        /* 3. Ana Kart Tasarımı */
+        .love-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 50px;
+            border-radius: 30px;
+            border: 2px solid rgba(255, 0, 102, 0.5);
+            text-align: center;
+            box-shadow: 0 0 50px rgba(255, 0, 102, 0.3);
+            animation: fadeIn 2s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin: 0;
+            background: linear-gradient(to right, #ff0066, #ff6699);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 10px rgba(255, 0, 102, 0.5);
+        }
+
+        .heart {
+            font-size: 80px;
+            color: #ff0066;
+            animation: beat 0.8s infinite alternate;
+            text-shadow: 0 0 20px #ff0066;
+            margin: 20px 0;
+        }
+
+        @keyframes beat {
+            to { transform: scale(1.3); }
+        }
+
+        .message {
+            font-size: 1.8rem;
+            color: #eee;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        /* 4. Alt Kısım Kayan Yazı */
+        .footer-marquee {
+            position: absolute;
+            bottom: 20px;
+            font-size: 1.2rem;
+            color: #ff6699;
+            width: 100%;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="marquee-container">
+        <span class="marquee-text">
+            MELEK EREN SENİ ÇOK SEVİYORUM • İYİ Kİ VARSIN • DÜNYANIN EN GÜZEL MELEĞİNE • SONSUZA KADAR BİRLİKTE • 
+        </span>
+    </div>
+
+    <div class="love-card">
+        <h1>MELEK EREN</h1>
+        <div class="heart">❤</div>
+        <div class="message">Seni her şeyden çok seviyorum...</div>
+    </div>
+
+    <div class="footer-marquee">
+        <marquee behavior="alternate">✨ Sen benim başıma gelen en güzel şeysin ✨</marquee>
+    </div>
+
+</body>
+</html>
